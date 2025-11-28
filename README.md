@@ -33,6 +33,8 @@
 Реализации: сортировки, бинарный поиск, стек, очередь, деревья, графы, BFS, DFS.
 
 🔗 [https://github.com/nooncatt/algorithms-python](https://github.com/nooncatt/Algorithms)
+
 🔗 [https://github.com/nooncatt/Yandex-algo-trainings-7.0](https://github.com/nooncatt/Yandex-algo-trainings-7.0)
+
 🔗 [https://github.com/nooncatt/Yandex-training-1.0-8.0](https://github.com/nooncatt/Yandex-training)
 
